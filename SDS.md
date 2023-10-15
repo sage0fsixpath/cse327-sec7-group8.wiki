@@ -1,0 +1,4 @@
+- [Sequence Diagrams](https://github.com/mdkhurshidjahan/cse327-sec7-group8/tree/main/Sequence%20Diagrams)
+- [Use Case Diagram](https://github.com/mdkhurshidjahan/cse327-sec7-group8/blob/main/Use%20Case%20Diagram.png)
+- [Class Diagram](https://github.com/mdkhurshidjahan/cse327-sec7-group8/blob/main/ClassDiagram.png)
+- [Extended Use Case Diagram](https://github.com/mdkhurshidjahan/cse327-sec7-group8/blob/main/Extended%20Use%20Case%20Diagram%202.png)
