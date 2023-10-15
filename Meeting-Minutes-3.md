@@ -1,7 +1,7 @@
 # Meeting Minutes 3
 
 ## Meeting Agenda
-**Date/Location:** 05-Sep-2020, Discord
+**Date/Location:** 13-Oct-2023, Messenger
 <br>**Attendees:**  Rahat, Khurshid and Zakir
 
 
@@ -9,7 +9,7 @@
 - Immediately completing the wiki page.
 - Work on the homepage of the website.
 - Update Trello.
-- Consulting with our lecturer in his office hours on 15/11/2023
+- Consulting with our lecturer in his office hours on 16/11/2023
 
 
 
