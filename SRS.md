@@ -1,0 +1,1 @@
+[SRS](https://github.com/mdkhurshidjahan/cse327-sec7-group8/blob/main/Software%20Requirements%20Specification.pdf)
