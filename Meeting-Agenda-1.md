@@ -1,4 +1,4 @@
-## Meeting Agenda - [Date]
+## Meeting Agenda - [18.08.23]
 
 **Meeting Purpose:** Discuss project goals, decisions, and tasks for the upcoming weeks.
 
