@@ -7,8 +7,7 @@
 
 ### Decisions:
 - Immediately completing the wiki page.
-- Work on the homepage of the website.
-- Update Trello.
+
 - Cypress has been selected as the unit testing tool.
 - Consulting with our lecturer in his office hours on 16/11/2023
 
