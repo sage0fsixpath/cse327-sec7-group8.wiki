@@ -16,9 +16,9 @@
 
 | Action                                                   | Allocated Team Member(s) | Deadline  |
 |----------------------------------------------------------|---------------------------|-----------|
-| Creating Meeting agenda and minutes pages as per our past discussions  | Khurshid  | 15/11/2023 |
-| Adding additional pages and improving the existing ones |Rahat    |      15/11/2023            |
-| Updating Trello |Zakir    |      15/11/2023            |
-| Consultation |Khurshid, Rahat    |      16/11/2023            |
+| Creating Meeting agenda and minutes pages as per our past discussions  | Khurshid  | 15/10/2023 |
+| Adding additional pages and improving the existing ones |Rahat    |      15/10/2023            |
+| Updating Trello |Zakir    |      15/10/2023            |
+| Consultation |Khurshid, Rahat    |      16/10/2023            |
 
 
