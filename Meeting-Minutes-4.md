@@ -1,30 +1,36 @@
-<html>
-<body>
-<!--StartFragment--><h1 id="user-content-meeting-minutes-3" style="box-sizing: border-box; font-size: 2em; margin-top: 0px !important; margin-right: 0px; margin-bottom: 16px; margin-left: 0px; font-weight: var(--base-text-weight-semibold, 600); line-height: 1.25; padding-bottom: 0.3em; border-bottom: 1px solid var(--borderColor-muted, var(--color-border-muted)); color: rgb(230, 237, 243); font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(13, 17, 23); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><a class="heading-link" href="https://github.com/mdkhurshidjahan/cse327-sec7-group8/wiki/Meeting-Minutes-3#meeting-minutes-3" style="box-sizing: border-box; background-color: transparent; color: unset; text-decoration: none;">Meeting Minutes 3<svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></h1><h2 id="user-content-meeting-agenda" style="box-sizing: border-box; margin-top: 24px; margin-bottom: 16px; font-size: 1.5em; font-weight: var(--base-text-weight-semibold, 600); line-height: 1.25; padding-bottom: 0.3em; border-bottom: 1px solid var(--borderColor-muted, var(--color-border-muted)); color: rgb(230, 237, 243); font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(13, 17, 23); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><a class="heading-link" href="https://github.com/mdkhurshidjahan/cse327-sec7-group8/wiki/Meeting-Minutes-3#meeting-agenda" style="box-sizing: border-box; background-color: transparent; color: unset; text-decoration: none;">Meeting Agenda<svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></h2><p style="box-sizing: border-box; margin-top: 0px; margin-bottom: 16px; color: rgb(230, 237, 243); font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(13, 17, 23); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><strong style="box-sizing: border-box; font-weight: var(--base-text-weight-semibold, 600);">Date/Location:</strong><span> </span>13-Oct-2023, Messenger<br style="box-sizing: border-box;"><strong style="box-sizing: border-box; font-weight: var(--base-text-weight-semibold, 600);">Attendees:</strong><span> </span>Rahat, Khurshid and Zakir</p><h3 id="user-content-decisions" style="box-sizing: border-box; margin-top: 24px; margin-bottom: 16px; font-size: 1.25em; font-weight: var(--base-text-weight-semibold, 600); line-height: 1.25; color: rgb(230, 237, 243); font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(13, 17, 23); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><a class="heading-link" href="https://github.com/mdkhurshidjahan/cse327-sec7-group8/wiki/Meeting-Minutes-3#decisions" style="box-sizing: border-box; background-color: transparent; color: unset; text-decoration: none;">Decisions:<svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg></a></h3><ul style="box-sizing: border-box; padding-left: 2em; margin-top: 0px; margin-bottom: 16px; color: rgb(230, 237, 243); font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;; font-size: 16px; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; background-color: rgb(13, 17, 23); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;"><li style="box-sizing: border-box;"><p style="box-sizing: border-box; margin-top: 16px; margin-bottom: 16px;">Immediately completing the wiki page.</p></li><li style="box-sizing: border-box; margin-top: 0.25em;"><p style="box-sizing: border-box; margin-top: 16px; margin-bottom: 16px;">Cypress has been selected as the unit testing tool.</p></li><li style="box-sizing: border-box; margin-top: 0.25em;"><p style="box-sizing: border-box; margin-top: 16px; margin-bottom: 16px;">Consulting with our lecturer in his office hours on 16/11/2023</p></li></ul>
-
-Action | Allocated Team Member(s) | Deadline
--- | -- | --
-Creating Meeting agenda and minutes pages as per our past discussions | Khurshid | 15/10/2023
-Adding additional pages and improving the existing ones | Rahat | 15/10/2023
-Updating Trello | Zakir | 15/10/2023
-Consultation | Khurshid, Rahat | 16/10/2023
-
-<!--EndFragment-->
-</body>
-</html>[Meeting Minutes 3](https://github.com/mdkhurshidjahan/cse327-sec7-group8/wiki/Meeting-Minutes-3#meeting-minutes-3)
-[Meeting Agenda](https://github.com/mdkhurshidjahan/cse327-sec7-group8/wiki/Meeting-Minutes-3#meeting-agenda)
-Date/Location: 13-Oct-2023, Messenger
-Attendees: Rahat, Khurshid and Zakir
-
-[Decisions:](https://github.com/mdkhurshidjahan/cse327-sec7-group8/wiki/Meeting-Minutes-3#decisions)
-Immediately completing the wiki page.
-
-Cypress has been selected as the unit testing tool.
-
-Consulting with our lecturer in his office hours on 16/11/2023
-
-Action	Allocated Team Member(s)	Deadline
-Creating Meeting agenda and minutes pages as per our past discussions	Khurshid	15/10/2023
-Adding additional pages and improving the existing ones	Rahat	15/10/2023
-Updating Trello	Zakir	15/10/2023
-Consultation	Khurshid, Rahat	16/10/2023
+<!--StartFragment-->
+<h1 id="user-content-meeting-minutes-3" style="...">Meeting Minutes 3</h1>
+<h2 id="user-content-meeting-agenda" style="...">Meeting Agenda</h2>
+<p style="..."><strong style="...">Date/Location:</strong> 21-Oct-2023, Discord<br><strong style="...">Attendees:</strong> Rahat, Khurshid, and Zakir</p>
+<h3 id="user-content-decisions" style="...">Decisions:</h3>
+<ul style="..."> 
+  <li style="...">Start working on backend and updating frontend.</li>
+  <li style="...">Start working on Cypress.</li>
+</ul>
+<table style="..."> <!-- Existing table with Action items -->
+  <tr>
+    <th>Action</th>
+    <th>Allocated Team Member(s)</th>
+    <th>Deadline</th>
+  </tr>
+  <tr>
+    <td>Implement 2 features on landing page</td>
+    <td>Rahat</td>
+    <td>25/10/2023</td>
+  </tr>
+  <tr>
+    <td>Implement login</td>
+    <td>Rahat</td>
+    <td>25/10/2023</td>
+  </tr>
+  <tr>
+    <td>Update home page</td>
+    <td>Khurshid</td>
+    <td>25/10/2023</td>
+  </tr>
+  <tr>
+    <td>Update profile page</td>
+    <td>Khurshid</td>
+    <td>25/10/2023</td>
+  </tr>
+</table>
