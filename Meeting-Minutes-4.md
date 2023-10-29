@@ -4,8 +4,8 @@
 <p style="..."><strong style="...">Date/Location:</strong> 29-Oct-2023, Discord<br><strong style="...">Attendees:</strong> Rahat, Khurshid</p>
 <h3 id="user-content-decisions" style="...">Decisions:</h3>
 <ul style="..."> 
-  <li style="...">Start working on backend and updating frontend.</li>
-  <li style="...">Start working on PHPUNIT.</li>
+  
+  <li style="...">The features attendees have to work on has been assigned.</li>
 </ul>
 <table style="..."> <!-- Existing table with Action items -->
   <tr>
@@ -16,7 +16,7 @@
   <tr>
     <td>Profile management</td>
     <td>Rahat</td>
-    <td>25/09/2023</td>
+    <td>29/09/2023</td>
   </tr>
   <tr>
     <td>Notification</td>
