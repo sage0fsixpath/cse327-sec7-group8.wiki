@@ -59,7 +59,7 @@ To use `unittest` for testing your code, follow these steps:
 
 
 
-## ### Example: Testing Mathematical Functions
+### Example: Testing Mathematical Functions
 
 In this example, we demonstrate how to test mathematical functions using `unittest`. Let's consider a simple module named `calc` containing mathematical operations:
 
