@@ -7,6 +7,8 @@ This document outlines the coding standards to be followed in our project for th
 ### Variable Names
 - Use lowercase for variable names.
 - Use hyphens to separate words in variable names: `my-variable-name`.
+![image](https://github.com/mdkhurshidjahan/cse327-sec7-group8/assets/73737980/49689762-2431-41b6-8e71-887705bb7216)
+
 
 ### Class and ID Names
 - Use lowercase for class and ID names.
